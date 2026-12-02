@@ -38,6 +38,83 @@ Power BI screenshots are available in [`powerbi/dashboard_screenshots/`](powerbi
 
 ```bash
 pip install -r requirements.txt
+# Tupperware: The Rise, Growth & Decline
+### End-to-End Data Analytics Project
+
+An academic Data Analytics project exploring Tupperware's business journey, product pricing, competitor positioning and selected financial indicators.
+
+## Project Objectives
+- Analyse the historical revenue trend of Tupperware's global parent company.
+- Compare India subsidiary sales and profit/loss for FY15 and FY23.
+- Examine product listings and observed prices across five brands.
+- Identify data-quality issues and derive evidence-based business insights.
+
+## Tools & Technologies
+- Python: Pandas, NumPy, Matplotlib
+- Power BI: Data modelling, DAX and visualisation
+- Excel: Data auditing and reconciliation
+- SQL: Analytical queries
+
+## Dataset Overview
+- 242 product records
+- 5 brands: Tupperware, Signoraware, Milton, Cello and Borosil
+- 7 product categories
+- 213 records eligible for observed listed-price comparison
+- 203 records eligible for discount calculation
+
+## Key Analysis
+1. Global parent-company revenue trend.
+2. India subsidiary sales and profit/loss comparison.
+3. Brand-wise product listings.
+4. Observed listed-price comparison.
+5. Product-category coverage and pricing.
+6. Data quality and limitations.
+
+## Repository Files
+- `Raw_Data_Immutable.csv` – Original product dataset.
+- `Cleaned_Validated_Data.csv` – Cleaned and validated dataset.
+- `analysis.py` – Main analysis entry point.
+- `rebuild_project.py` – Data cleaning and analysis pipeline.
+- `make_charts.py` – Python chart generation.
+- `export_powerbi.py` – Power BI dataset export.
+- `CORRECTION_LOG.md` – Documented corrections.
+- `DATA_QUALITY_AND_LIMITATIONS.md` – Data limitations.
+- `BUSINESS_QUESTIONS_AND_ANSWERS_CORRECTED.md` – Business findings.
+- `Tupperware_Corrected_Project_Report.docx` – Project report.
+- `Tupperware_Corrected_Stakeholder_Deck.pptx` – Presentation.
+- `Tupperware_Data_Audit_and_Corrected_Workbook.xlsx` – Audit workbook.
+- `Tupperware_Full_Data_Audit_Report.docx` – Detailed audit report.
+- Power BI dashboard: `TupperwareAnalysis.pbix` (currently uploaded filename should be corrected).
+
+## Run the Python Project
+
+Install dependencies:
+
+```bash
+pip install pandas numpy matplotlib python-docx python-pptx openpyxl
+```
+
+Run from the project folder:
+
+```bash
+python analysis.py
+python make_charts.py
+python export_powerbi.py
+```
+
+## Important Data Limitations
+- Product prices represent one collection snapshot, not verified checkout prices.
+- Brand-level price comparisons are descriptive, not matched-SKU comparisons.
+- Missing product specifications mean unknown, not absent.
+- India financial data contains two endpoints, FY15 and FY23.
+- Global parent and India subsidiary financials have different reporting scopes.
+- The dataset does not establish actual sales, market share, price elasticity or causal reasons for Tupperware's decline.
+
+## Conclusion
+The project demonstrates data cleaning, validation, exploratory analysis, visualisation and business interpretation using Python, SQL, Excel and Power BI.
+
+The findings are interpreted within the limits of the available data.
+
 python rebuild_project.py
 python validate_project.py
 ```
